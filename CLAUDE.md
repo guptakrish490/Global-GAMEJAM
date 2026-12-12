@@ -3,18 +3,14 @@
 ## What this is
 A gamified event site for a college gaming hackathon. Visitors control a
 low-poly warrior in a single 3D island scene and walk to stations to read
-about the event. Registration itself is a normal 2D page.
+about the event. Registration happens on the official Global Game Jam page.
 
 ## Division of work
 I am the FRONTEND developer. I own:
   app/page.tsx, app/layout.tsx, app/classic/**,
   components/**, lib/** (except schema.ts and db.ts)
-My teammate owns the BACKEND:
-  app/register/**, app/actions/**, app/admin/**, app/api/**,
-  lib/db.ts, lib/email.ts, lib/schema.ts
-NEVER create or edit files in his folders. If something needs a backend,
-stub it with mock data and tell me.
-lib/types.ts is a SHARED CONTRACT. Do not edit it without telling me why.
+Registration is external; do not add a local registration API, database,
+admin panel, or registration form to this site.
 
 ## Stack
 Next.js App Router, TypeScript strict, Tailwind CSS.

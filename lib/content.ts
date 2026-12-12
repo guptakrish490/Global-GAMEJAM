@@ -136,7 +136,7 @@ export const footer = {
     {
       title: "Get involved",
       links: [
-        { label: "Register", href: "/register" },
+        { label: "Register on Global Game Jam", href: "https://globalgamejam.org/jam-sites/2027/ggj27-sri-city-iiit" },
         { label: "Email us", href: "mailto:hello@example.com" }, // TODO: confirm
         { label: "Back to top", href: "#home" },
       ],
