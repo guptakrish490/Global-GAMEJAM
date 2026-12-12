@@ -1,13 +1,9 @@
 import Link from "next/link";
 import { Gamepad2, Globe } from "lucide-react";
-import ComingSoonTrigger from "@/components/ui/coming-soon/ComingSoonTrigger";
-import RegistrationGate from "@/components/ui/RegistrationGate";
 import { socialIcons } from "@/components/ui/socialIcons";
 import {
   event,
   footer,
-  registerLink,
-  registrationClosedLabel,
 } from "@/lib/content";
 
 const textClass = "inline-block py-1 text-sm text-lo";
@@ -27,17 +23,7 @@ function FooterLink({ label, href }: { label: string; href: string }) {
       {label}
     </Link>
   );
-  if (href !== registerLink.href) return link;
-
-  return (
-    <RegistrationGate
-      open={link}
-      comingSoon={
-        <ComingSoonTrigger className={linkClass}>{label}</ComingSoonTrigger>
-      }
-      closed={<span className={textClass}>{registrationClosedLabel}</span>}
-    />
-  );
+  return link;
 }
 
 export default function Footer() {
