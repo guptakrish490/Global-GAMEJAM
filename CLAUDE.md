@@ -6,9 +6,8 @@ low-poly warrior in a single 3D island scene and walk to stations to read
 about the event. Registration happens on the official Global Game Jam page.
 
 ## Division of work
-I am the FRONTEND developer. I own:
-  app/page.tsx, app/layout.tsx, app/classic/**,
-  components/**, lib/** (except schema.ts and db.ts)
+The repository contains the Next.js frontend in `app/`, `components/`, and
+`lib/`, plus static assets in `public/`.
 Registration is external; do not add a local registration API, database,
 admin panel, or registration form to this site.
 
