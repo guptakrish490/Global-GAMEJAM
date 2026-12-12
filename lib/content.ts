@@ -500,11 +500,10 @@ export const nav = {
   closeMenu: "Close menu",
 };
 
-// TODO: confirm the route with the backend developer; /register does not exist yet
 export const registerLink: NavLink = {
   id: "register",
-  label: "Register",
-  href: "/register",
+  label: "Register on Global Game Jam",
+  href: "https://globalgamejam.org/jam-sites/2027/ggj27-sri-city-iiit",
 };
 
 export const classicPath = "/classic";
