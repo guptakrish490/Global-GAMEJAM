@@ -27,11 +27,7 @@ export const hero = {
   primaryCta: "Register your team",
   secondaryCta: "Explore tracks",
   scrollCue: "Scroll",
-  statsLoading: "Loading",
-  statsUnavailable: "Not available",
   statLabels: {
-    spotsLeft: "Spots left",
-    teams: "Teams registered",
     prizePool: "Prize pool",
     duration: "Of hacking",
   },
@@ -113,11 +109,6 @@ export const cta = {
   title: "Ready to press start?",
   description: "Spots are limited. Lock in your team before they fill up.",
   button: "Register now",
-  spotsLeft: "spots left",
-  closes: "Registration closes",
-  closedDescription: "This year's teams are locked in. See you at the event.",
-  unavailable: "Live availability is unavailable right now",
-  statsLoading: "Checking availability",
 };
 
 export const footer = {
@@ -583,29 +574,13 @@ export const registerPanel = {
   eyebrow: "You reached the throne",
   headline: "Your seat is waiting.", // TODO: confirm
   pitch: "Bring up to three friends, ship a playable game in 30 hours and play for the prize pool.", // TODO: confirm
-  /** {left} and {total} are replaced with live numbers. */
-  slots: "{left} of {total} slots left",
-  slotsUnavailable: "Live availability is unavailable right now",
-  progressLabel: "Slots claimed",
-  closes: "Registration closes",
   button: "CLAIM YOUR PLACE",
-  closedTitle: "Registrations closed",
-  closedBody: cta.closedDescription,
 };
 
 export const siteMeta = {
   title: "Gaming Hackathon", // TODO: confirm
   description: "A college gaming hackathon.", // TODO: confirm
 };
-
-export const registrationSoon = {
-  title: "REGISTRATIONS OPEN SOON",
-  line: "Registrations open soon",
-  subtitle: "Sign-ups aren't live yet. Check back shortly.",
-  close: "Close",
-};
-
-export const registrationClosedLabel = "Registrations closed";
 
 interface CreditLink {
   label: string;

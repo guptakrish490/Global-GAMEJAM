@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
-import ComingSoonHost from "@/components/ui/coming-soon/ComingSoonHost";
 import DevTodoBanner from "@/components/ui/DevTodoBanner";
 import { siteMeta } from "@/lib/content";
 import { COLORS, SITE_IS_PUBLIC } from "@/lib/world-config";
@@ -42,7 +41,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body>
         {children}
-        <ComingSoonHost />
         <DevTodoBanner />
       </body>
     </html>

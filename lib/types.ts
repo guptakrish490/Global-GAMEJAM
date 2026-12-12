@@ -77,24 +77,3 @@ export interface NavLink {
 /** The station panels. A misspelt key is a compile error. */
 export type PanelKey =
   "register" | "about" | "tracks" | "timeline" | "prizes" | "faq" | "team";
-
-// Live data (backend will provide this)
-
-export type RegistrationStatus = "coming_soon" | "open" | "closed";
-
-export interface EventStats {
-  /** False only for real sign-up data. Counts are hidden otherwise. */
-  isMockData: boolean;
-  spotsTotal: number;
-  spotsLeft: number;
-  teamsRegistered: number;
-  registrationOpen: boolean;
-  registrationStatus: RegistrationStatus;
-  /** ISO 8601 string with timezone offset */
-  closesAt: string;
-}
-
-// Registration (backend owns, frontend only links to it)
-
-export type RegistrationResult =
-  { ok: true; teamCode: string } | { ok: false; error: string };

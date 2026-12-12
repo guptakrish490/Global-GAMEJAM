@@ -1,8 +1,6 @@
-import { Suspense } from "react";
 import RegisterButton from "@/components/ui/RegisterButton";
 import { cta } from "@/lib/content";
 import { CtaFooterMotion } from "./AnimatedSections";
-import CtaAvailability, { CtaDescription } from "./CtaAvailability";
 import Footer from "./Footer";
 
 export default function CtaFooter() {
@@ -16,22 +14,9 @@ export default function CtaFooter() {
           >
             {cta.title}
           </h2>
-          <p className="mt-6 max-w-xl text-lg text-lo">
-            <Suspense fallback={cta.description}>
-              <CtaDescription />
-            </Suspense>
-          </p>
+          <p className="mt-6 max-w-xl text-lg text-lo">{cta.description}</p>
           <div className="mt-10">
             <RegisterButton size="lg">{cta.button}</RegisterButton>
-          </div>
-          {/* Height reserved so the streamed line cannot push the footer. */}
-          <div
-            data-availability
-            className="mt-6 min-h-10 text-sm text-lo sm:min-h-5"
-          >
-            <Suspense fallback={<p>{cta.statsLoading}</p>}>
-              <CtaAvailability />
-            </Suspense>
           </div>
         </div>
       </section>
